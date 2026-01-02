@@ -1,0 +1,56 @@
+import time
+def rightalinetri(n):
+    print('-'*50)
+    print('RIGHT ANGLE TRIANGLE(RIGHT)')
+    print('-'*50)
+    print()
+    for i in range(1,n+1):
+        print(' '*(n-i)+'*'*i,end='')
+    print()
+    time.sleep(1)
+    inp=input("WANT ME TO TEACH U HOW TO CREATE A RIGHT ANGLED TRIANGLE(LEFT ALINE) STAR PATTERN USING PYTHON?: yes/no:").strip().lower()
+        if inp=='yes':
+            time.sleep(1)
+            print(f"{'-'*8}HERE YOU GO{'-'*8}")
+            print("TAKE YOUR LAPTOP,OPEN SOURCES LIKE NOTEPAD++,VSCODE OR ANY ONLINE COMPILER IN A MOBILE")
+            time.sleep(1)
+            inp1=input('IF yes,WE CAN CONTINUE:')
+            if inp1=='yes':
+              print('WE HAVE TO PRINT 5 ROWS')
+            print('BUT STARS SHOULD START FROM THE RIGHT SIDE')
+            time.sleep(1)
+
+            print('ROW WISE UNDERSTANDING:')
+            print('   ROW 1 → 4 SPACES + 1 STAR')
+            print('   ROW 2 → 3 SPACES + 2 STARS')
+            print('   ROW 3 → 2 SPACES + 3 STARS')
+            print('   ROW 4 → 1 SPACE  + 4 STARS')
+            print('   ROW 5 → 0 SPACE  + 5 STARS')
+            time.sleep(2)
+
+            print('NOW LET US BREAK THE LOGIC')
+            print('SPACES = n - i')
+            print('STARS  = i')
+            time.sleep(1)
+
+            inp2 = input('LETS MOVE INTO THE CODE: TYPE yes: ').strip().lower()
+            if inp2 == 'yes':
+                print('IT GOES LIKE THIS:')
+                print()
+                print('     n = 5')
+                print('     for i in range(1, n+1):')
+                print('         spaces = n - i')
+                print('         stars = i')
+                print("         print(' ' * spaces + '*' * stars)")
+                print()
+                print('WHY THIS WORKS?')
+                print('- Spaces push stars to the right')
+                print('- Stars increase row by row')
+                print()
+                print('IMPORTANT NOTE:')
+                print('- No nested loop needed here')
+                print('- String multiplication does the job')
+                time.sleep(1)
+
+                print('AMAZING')
+                print('YOU LEARNED HOW TO CREATE A RIGHT ALIGNED RIGHT ANGLED TRIANGLE USING PYTHON')
